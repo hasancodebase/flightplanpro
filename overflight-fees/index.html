@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAA Overflight Fee Calculator (US Airspace) | FlightPlanPro</title><meta name="description" content="Estimate the FAA overflight fee from en route and oceanic distance, using the 14 CFR 187.53 rates, with a worked example.">
+<meta name="google-site-verification" content="JARo9iKbe9vjR2gKSiOTNG7SJquxuAxdTHmrpQ-QSsc">
+<link rel="canonical" href="https://flightplanpro.net/overflight-fees/"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:title" content="FAA Overflight Fee Calculator (US Airspace) | FlightPlanPro"><meta property="og:description" content="Estimate the FAA overflight fee from en route and oceanic distance, using the 14 CFR 187.53 rates, with a worked example."><meta property="og:url" content="https://flightplanpro.net/overflight-fees/"><meta property="og:site_name" content="FlightPlanPro"><meta property="og:image" content="https://flightplanpro.net/assets/flightplanpro-social-card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://flightplanpro.net/assets/flightplanpro-social-card.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0f2a3d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f2a3d'/%3E%3Cpath d='M5 24 27 8' stroke='%23e0407f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css"></head><body>
+<a class="skip" href="#m">Skip to content</a>
+<header><div class="wrap bar"><a class="logo" href="/">FlightPlan<b>Pro</b></a>
+<nav aria-label="Main"><a href="/metar/">METAR</a><a href="/taf/">TAF</a><a href="/tools/crew-duty-limits/">Crew duty</a><a href="/guides/">Guides</a><a href="/tools/">All tools</a><a class="cta" href="/flight-planner/">Plan a flight</a><a href="/about/">About</a></nav><p><a href="/nat-tracks/">NAT tracks today: live map and tables</a></p></div></header>
+<main><div class="wrap">
+<h1>FAA overflight fee calculator</h1>
+<p>Estimate the US fee for a flight that crosses FAA-controlled airspace. For training and reference only: the FAA calculates the actual charge from its own flight data.</p>
+<p><label>En route distance (NM)<br><input id="ovf-en" type="number" min="0" step="1" value="0" inputmode="decimal"></label></p>
+<p><label>Oceanic distance (NM)<br><input id="ovf-oc" type="number" min="0" step="1" value="0" inputmode="decimal"></label></p>
+<p role="status"><strong id="ovf-out">Estimated fee: US$0.00</strong></p>
+<h2>How the fee is worked out</h2>
+<p>Under 14 CFR 187.53, the rate is US$61.75 per 100 NM for en route airspace and US$26.51 per 100 NM for oceanic airspace (rates from 1 January 2019). The two parts are added together. Distance is the great circle distance from the entry point to the exit point of US-controlled airspace. Checked December 2026: <a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-K/part-187" rel="noopener">read the current rule</a>.</p>
+<h2>Worked example</h2>
+<p>600 NM en route is 6 &times; 61.75 = US$370.50. 1,000 NM oceanic is 10 &times; 26.51 = US$265.10. The total is US$635.60.</p>
+<h2>Common mistakes</h2>
+<p>Do not use the whole route distance: count only the part inside US-controlled airspace. Do not mix the two rates. Some flights are exempt or covered by separate agreements, so check the rule.</p>
+<script src="/overflight-fees/calc.js"></script>
+</div></main>
+
+<footer><div class="wrap"><p><b>Not for operational use.</b> FlightPlanPro tools are for training and planning reference only. Always verify against your aircraft's approved manual (AFM/POH), current weather and NOTAMs, and applicable regulations.</p>
+<p><a href="/tools/">All tools</a> · <a href="/about/">About</a> · <a href="/data-sources/">Data sources</a> · <a href="/disclaimer/">Safety disclaimer</a> · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a> · <a href="/site-map/">Site map</a> · &copy; 2026 FlightPlanPro</p></div></footer></body></html>
